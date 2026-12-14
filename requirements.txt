@@ -1,0 +1,12 @@
+# Required
+Pillow>=10.0
+
+# Optional fallback for Pillow builds WITHOUT libraqm support.
+# If your Pillow has raqm (most modern wheels do), you don't need these.
+# arabic-reshaper>=3.0
+# python-bidi>=0.4
+
+
+
+
+
